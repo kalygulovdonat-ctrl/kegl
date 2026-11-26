@@ -11,3 +11,8 @@ npm install
 npm run dev     # http://localhost:4183
 npm run build   # сборка в docs/ для GitHub Pages
 ```
+
+## Автор и лицензия
+Автор — [kalygulovdonat-ctrl](https://github.com/kalygulovdonat-ctrl). © 2026, все права защищены.
+Копировать этот код в другие репозитории, публиковать его и выдавать за свою работу без разрешения автора запрещено.
+Подробности — в файле [LICENSE](LICENSE).
